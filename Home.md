@@ -46,9 +46,4 @@ Developing  a sprint boot(supports from 2.0.1.RELEASE) REST services using Rest 
 		virtualan.datasource.password=<>
 
 # Example project available for your reference:
-1. Rest Controller sample project:
-   https://github.com/elans3/virtualan-springboot-controller-example
-2. Apache CXF sample project available:
-   https://github.com/elans3/virtualan-springboot-cxf-example
-3. Open API Specification converted as Virtualized service.
-   https://github.com/elans3/openapi-virtualan-impl
+1. https://github.com/virtualansoftware/virtualan-openapi-demo
