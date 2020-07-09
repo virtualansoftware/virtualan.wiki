@@ -8,7 +8,7 @@ Virtualan has user-friendly interface (UI) to set up the test data for your spec
 
 ## To Access Virtualan UI
 1)	Navigate to Virtualan UI with following URL: http://localhost/virtualan-ui.html#/
-           ![Virtualan Home Page](https://github.com/virtualansoftware/virtualan/tree/master/modules/virtualan-plugin/src/main/resources/META-INF/resources/static/img/tutorials/Home..png) 
+           ![Virtualan Home Page](https://raw.githubusercontent.com/virtualansoftware/virtualan/master/modules/virtualan-plugin/src/main/resources/META-INF/resources/static/img/tutorials/Home..png)
 2)	From “Virtual Service” menu:  select “Add Mock” drop-down:
 3)	Select appropriate API operation  that would need to set up
 4)	This User interface would be grouped by API’s parent resource:
