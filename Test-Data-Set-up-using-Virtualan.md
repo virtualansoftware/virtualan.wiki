@@ -1,4 +1,4 @@
-Virtualan has user-friendly interface (UI) to set up the test data for your specific type of Rest APIs. This UI would help Developer, Functional Tester or Automation Tester to set up the test data for their specific use cases and test scenarios.
+Virtualan has RESTAPI and user-friendly interface (UI) to set up the test data for your specific type of Rest APIs. This UI would help Developer, Functional Tester or Automation Tester to set up the test data for their specific use cases and test scenarios.
 
 ## Virtualan would perform a "Request Matching" with following attribute choices:
 * End point Rest URL
