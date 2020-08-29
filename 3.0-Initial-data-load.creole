@@ -1,5 +1,11 @@
+## How to setup Initial load
+1) The following properties would used to setup the initial data for the virtualized service. 
+```
+virtualan.data.load=<file name from classpath>
+```
 
-
+2) The following information added in the application.properties for the application startup.
+```
 server.port=8080
 virtualan.datasource.driver-class-name=org.hsqldb.jdbcDriver
 virtualan.datasource.jdbcurl=jdbc:hsqldb:mem:dataSource
@@ -7,3 +13,9 @@ virtualan.datasource.username=sa
 virtualan.datasource.password=
 virtualan.application.name=The Service Virtualization Product
 virtualan.data.load=initial-load.json
+```
+3) For the above sample initial-load.json is the file name should be a available in the classpath.
+
+## How create the initial data to be loaded.
+1) 
+ 
