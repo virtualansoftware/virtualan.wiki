@@ -10,7 +10,8 @@
 
 	• Add Soap Query API request and Response Mock for Salesforce PARTNER WSDL 
 		○ Show Demo for sample Query SOAP API from URN:PARTNER.SOAP.SFORCE.COM WSDL:
-		○ Request XML :
+		○ Use Type as "Response" and Content Type as "XML"
+                ○ Request XML :
 		<query xmlns="urn:partner.soap.sforce.com">    
 		   <queryString>select FirstName, LastName, Age from Contact</queryString>
 		</query>
