@@ -7,9 +7,9 @@
 	* Reference documents: https://github.com/virtualansoftware/virtualan/wiki 
 
 4. Add Soap Query API request and Response Mock for Salesforce PARTNER WSDL 
-	* Show Demo for sample Query SOAP API from URN:PARTNER.SOAP.SFORCE.COM WSDL:
-	* Use Type as "Response" and Content Type as "XML"
-        * Request XML :
+* Show Demo for sample Query SOAP API from URN:PARTNER.SOAP.SFORCE.COM WSDL:
+* Use Type as "Response" and Content Type as "XML"
+* Request XML :
 
 ```	
         <query xmlns="urn:partner.soap.sforce.com">    
@@ -17,7 +17,7 @@
 	</query>
 ``` 
 
-	* Response XML:
+* Response XML:
 
 ```
  	   <urn:queryResponse  xmlns:urn="urn:partner.soap.sforce.com" xmlns:urn1="urn:sobject.partner.soap.sforce.com">
