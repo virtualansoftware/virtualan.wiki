@@ -10,11 +10,17 @@
 	* Show Demo for sample Query SOAP API from URN:PARTNER.SOAP.SFORCE.COM WSDL:
 	* Use Type as "Response" and Content Type as "XML"
         * Request XML :
-	<query xmlns="urn:partner.soap.sforce.com">    
+
+```	
+        <query xmlns="urn:partner.soap.sforce.com">    
 	   <queryString>select FirstName, LastName, Age from Contact</queryString>
 	</query>
+``` 
+
 	* Response XML:
-	<urn:queryResponse  xmlns:urn="urn:partner.soap.sforce.com" xmlns:urn1="urn:sobject.partner.soap.sforce.com">
+
+```
+ 	   <urn:queryResponse  xmlns:urn="urn:partner.soap.sforce.com" xmlns:urn1="urn:sobject.partner.soap.sforce.com">
 		 <urn:result>
 			<urn:done>false</urn:done>
 			<urn:queryLocator>01g30000590JAAQ-3</urn:queryLocator>
@@ -25,7 +31,8 @@
 			 </urn:records>
 			<urn:size>10</urn:size>
 		 </urn:result>
-     </urn:queryResponse>
+           </urn:queryResponse>
+```
 5. SOAP Virtualized Webservice end point:
 	* https://sforce.virtualandemo.com/virtualan/ws/Soap/u/49.0
 		§ OR
