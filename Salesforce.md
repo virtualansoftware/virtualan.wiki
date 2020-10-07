@@ -3,17 +3,17 @@
 2. Live demo deployed in: 
  [https://sforce.virtualandemo.com/virtualan-ui](https://sforce.virtualandemo.com/virtualan-ui)
 3. To setup a virtualized service for Salesforce refer the following project:
-	○ https://github.com/virtualansoftware/virtualan-wsdl-demo 
-	○ Reference documents: https://github.com/virtualansoftware/virtualan/wiki 
+	* https://github.com/virtualansoftware/virtualan-wsdl-demo 
+	* Reference documents: https://github.com/virtualansoftware/virtualan/wiki 
 
 4. Add Soap Query API request and Response Mock for Salesforce PARTNER WSDL 
-	○ Show Demo for sample Query SOAP API from URN:PARTNER.SOAP.SFORCE.COM WSDL:
-	○ Use Type as "Response" and Content Type as "XML"
-        ○ Request XML :
+	* Show Demo for sample Query SOAP API from URN:PARTNER.SOAP.SFORCE.COM WSDL:
+	* Use Type as "Response" and Content Type as "XML"
+        * Request XML :
 	<query xmlns="urn:partner.soap.sforce.com">    
 	   <queryString>select FirstName, LastName, Age from Contact</queryString>
 	</query>
-	○ Response XML:
+	* Response XML:
 	<urn:queryResponse  xmlns:urn="urn:partner.soap.sforce.com" xmlns:urn1="urn:sobject.partner.soap.sforce.com">
 		 <urn:result>
 			<urn:done>false</urn:done>
@@ -26,9 +26,9 @@
 			<urn:size>10</urn:size>
 		 </urn:result>
      </urn:queryResponse>
-• SOAP Virtualized Webservice end point:
-	○ https://sforce.virtualandemo.com/virtualan/ws/Soap/u/49.0
+5. SOAP Virtualized Webservice end point:
+	* https://sforce.virtualandemo.com/virtualan/ws/Soap/u/49.0
 		§ OR
-	○ https://sforce.virtualandemo.com/virtualan/ws  path must be:      
-• Open Api IOT Mock Endpoint:
-	○ https://sforce.virtualandemo.com/swagger-ui/index.html?url=/yaml/IOT-connect-api-45.0/iot-connect-api-45.0.yaml 
+	* https://sforce.virtualandemo.com/virtualan/ws  path must be:      
+6. Open Api IOT Mock Endpoint:
+	* https://sforce.virtualandemo.com/swagger-ui/index.html?url=/yaml/IOT-connect-api-45.0/iot-connect-api-45.0.yaml 
