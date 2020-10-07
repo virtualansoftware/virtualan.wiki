@@ -1,7 +1,7 @@
 	• Open API contract and/or WSDL can be converted as Virtualized Service with easy configuration.
 	
 	•  Live demo deployed in: 
-		○ https://sforce.virtualandemo.com/virtualan-ui.html
+		○ [https://sforce.virtualandemo.com/virtualan-ui](https://sforce.virtualandemo.com/virtualan-ui)
 	
 	•  To setup a virtualized service for Salesforce refer the following project:
 		○ https://github.com/virtualansoftware/virtualan-wsdl-demo 
@@ -31,6 +31,6 @@
 	• SOAP Virtualized Webservice end point:
 		○ https://sforce.virtualandemo.com/virtualan/ws/Soap/u/49.0
 			§ OR
-		○ https://sforce.virtualandemo.com/virtualan/ws  path is must      
+		○ https://sforce.virtualandemo.com/virtualan/ws  path must be:      
 	• Open Api IOT Mock Endpoint:
 		○ https://sforce.virtualandemo.com/swagger-ui/index.html?url=/yaml/IOT-connect-api-45.0/iot-connect-api-45.0.yaml 
